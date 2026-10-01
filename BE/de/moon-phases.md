@@ -2,7 +2,6 @@
 
 Tag        | Phase  | Symbole | Name
 -----------|-------:|---|---
-2026-03-26 |  7.656 | 🌓 | Erstes Viertel
 2026-04-02 | 14.422 | 🌕 | Vollmond
 2026-04-10 | 21.267 | 🌗 | Letztes Viertel
 2026-04-18 |  1.045 | 🌑 | Neumond
@@ -287,3 +286,4 @@ Tag        | Phase  | Symbole | Name
 2031-12-07 | 21.345 | 🌗 | Letztes Viertel
 2031-12-14 |  0.111 | 🌑 | Neumond
 2031-12-21 |  7.422 | 🌓 | Erstes Viertel
+2031-12-29 | 14.733 | 🌕 | Vollmond

@@ -2,15 +2,6 @@
 
 Dag        | Fase   | Simbool | Naam
 -----------|-------:|---|---
-2026-03-20 |  1.433 | 🌒 | Groeiende sekelmaan
-2026-03-21 |  2.522 | 🌒 | Groeiende sekelmaan
-2026-03-22 |  3.533 | 🌒 | Groeiende sekelmaan
-2026-03-23 |  4.545 | 🌒 | Groeiende sekelmaan
-2026-03-24 |  5.633 | 🌒 | Groeiende sekelmaan
-2026-03-25 |  6.645 | 🌒 | Groeiende sekelmaan
-2026-03-26 |  7.656 | 🌓 | Eerste kwartier
-2026-03-27 |  8.667 | 🌔 | Groeiende bolmaan
-2026-03-28 |  9.600 | 🌔 | Groeiende bolmaan
 2026-03-29 | 10.611 | 🌔 | Groeiende bolmaan
 2026-03-30 | 11.545 | 🌔 | Groeiende bolmaan
 2026-03-31 | 12.556 | 🌔 | Groeiende bolmaan
@@ -2111,3 +2102,12 @@ Dag        | Fase   | Simbool | Naam
 2031-12-25 | 11.233 | 🌔 | Groeiende bolmaan
 2031-12-26 | 12.089 | 🌔 | Groeiende bolmaan
 2031-12-27 | 13.022 | 🌔 | Groeiende bolmaan
+2031-12-28 | 13.878 | 🌔 | Groeiende bolmaan
+2031-12-29 | 14.733 | 🌕 | Volmaan
+2031-12-30 | 15.589 | 🌖 | Afnemende bolmaan
+2031-12-31 | 16.367 | 🌖 | Afnemende bolmaan
+2032-01-01 | 17.222 | 🌖 | Afnemende bolmaan
+2032-01-02 | 18.078 | 🌖 | Afnemende bolmaan
+2032-01-03 | 18.933 | 🌖 | Afnemende bolmaan
+2032-01-04 | 19.789 | 🌖 | Afnemende bolmaan
+2032-01-05 | 20.645 | 🌖 | Afnemende bolmaan

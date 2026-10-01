@@ -2,15 +2,6 @@
 
 Day        | Phase  | Symbol | Name
 -----------|-------:|---|---
-2026-03-20 |  1.433 | 🌒 | Waxing crescent
-2026-03-21 |  2.522 | 🌒 | Waxing crescent
-2026-03-22 |  3.533 | 🌒 | Waxing crescent
-2026-03-23 |  4.545 | 🌒 | Waxing crescent
-2026-03-24 |  5.633 | 🌒 | Waxing crescent
-2026-03-25 |  6.645 | 🌒 | Waxing crescent
-2026-03-26 |  7.656 | 🌓 | First quarter
-2026-03-27 |  8.667 | 🌔 | Waxing gibbous
-2026-03-28 |  9.600 | 🌔 | Waxing gibbous
 2026-03-29 | 10.611 | 🌔 | Waxing gibbous
 2026-03-30 | 11.545 | 🌔 | Waxing gibbous
 2026-03-31 | 12.556 | 🌔 | Waxing gibbous
@@ -2111,3 +2102,12 @@ Day        | Phase  | Symbol | Name
 2031-12-25 | 11.233 | 🌔 | Waxing gibbous
 2031-12-26 | 12.089 | 🌔 | Waxing gibbous
 2031-12-27 | 13.022 | 🌔 | Waxing gibbous
+2031-12-28 | 13.878 | 🌔 | Waxing gibbous
+2031-12-29 | 14.733 | 🌕 | Full moon
+2031-12-30 | 15.589 | 🌖 | Waning gibbous
+2031-12-31 | 16.367 | 🌖 | Waning gibbous
+2032-01-01 | 17.222 | 🌖 | Waning gibbous
+2032-01-02 | 18.078 | 🌖 | Waning gibbous
+2032-01-03 | 18.933 | 🌖 | Waning gibbous
+2032-01-04 | 19.789 | 🌖 | Waning gibbous
+2032-01-05 | 20.645 | 🌖 | Waning gibbous

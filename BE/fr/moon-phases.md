@@ -2,7 +2,6 @@
 
 Jour       | Phase  | Symbole | Nom
 -----------|-------:|---|---
-2026-03-26 |  7.656 | 🌓 | Premier quartier
 2026-04-02 | 14.422 | 🌕 | Pleine lune
 2026-04-10 | 21.267 | 🌗 | Dernier quartier
 2026-04-18 |  1.045 | 🌑 | Nouvelle lune
@@ -287,3 +286,4 @@ Jour       | Phase  | Symbole | Nom
 2031-12-07 | 21.345 | 🌗 | Dernier quartier
 2031-12-14 |  0.111 | 🌑 | Nouvelle lune
 2031-12-21 |  7.422 | 🌓 | Premier quartier
+2031-12-29 | 14.733 | 🌕 | Pleine lune

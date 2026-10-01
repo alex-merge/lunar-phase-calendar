@@ -2,7 +2,6 @@
 
 Dag        | Fase   | Symbool | Naam
 -----------|-------:|---|---
-2026-03-26 |  7.656 | 🌓 | Eerste kwartier
 2026-04-02 | 14.422 | 🌕 | Volle maan
 2026-04-10 | 21.267 | 🌗 | Laatste kwartier
 2026-04-18 |  1.045 | 🌑 | Nieuwe maan
@@ -287,3 +286,4 @@ Dag        | Fase   | Symbool | Naam
 2031-12-07 | 21.345 | 🌗 | Laatste kwartier
 2031-12-14 |  0.111 | 🌑 | Nieuwe maan
 2031-12-21 |  7.422 | 🌓 | Eerste kwartier
+2031-12-29 | 14.733 | 🌕 | Volle maan

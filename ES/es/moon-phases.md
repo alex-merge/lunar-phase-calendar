@@ -2,7 +2,6 @@
 
 Día        | Fase   | Símbolo | Nombre
 -----------|-------:|---|---
-2026-03-26 |  7.656 | 🌓 | Cuarto creciente
 2026-04-02 | 14.422 | 🌕 | Luna llena
 2026-04-10 | 21.267 | 🌗 | Cuarto menguante
 2026-04-18 |  1.045 | 🌑 | Luna nueva
@@ -287,3 +286,4 @@ Día        | Fase   | Símbolo | Nombre
 2031-12-07 | 21.345 | 🌗 | Cuarto menguante
 2031-12-14 |  0.111 | 🌑 | Luna nueva
 2031-12-21 |  7.422 | 🌓 | Cuarto creciente
+2031-12-29 | 14.733 | 🌕 | Luna llena

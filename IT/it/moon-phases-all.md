@@ -2,15 +2,6 @@
 
 Giorno     | Fase   | Simbolo | Nome
 -----------|-------:|---|---
-2026-03-20 |  1.433 | 🌒 | Luna crescente
-2026-03-21 |  2.522 | 🌒 | Luna crescente
-2026-03-22 |  3.533 | 🌒 | Luna crescente
-2026-03-23 |  4.545 | 🌒 | Luna crescente
-2026-03-24 |  5.633 | 🌒 | Luna crescente
-2026-03-25 |  6.645 | 🌒 | Luna crescente
-2026-03-26 |  7.656 | 🌓 | Primo quarto
-2026-03-27 |  8.667 | 🌔 | Gibbosa crescente
-2026-03-28 |  9.600 | 🌔 | Gibbosa crescente
 2026-03-29 | 10.611 | 🌔 | Gibbosa crescente
 2026-03-30 | 11.545 | 🌔 | Gibbosa crescente
 2026-03-31 | 12.556 | 🌔 | Gibbosa crescente
@@ -2111,3 +2102,12 @@ Giorno     | Fase   | Simbolo | Nome
 2031-12-25 | 11.233 | 🌔 | Gibbosa crescente
 2031-12-26 | 12.089 | 🌔 | Gibbosa crescente
 2031-12-27 | 13.022 | 🌔 | Gibbosa crescente
+2031-12-28 | 13.878 | 🌔 | Gibbosa crescente
+2031-12-29 | 14.733 | 🌕 | Luna piena
+2031-12-30 | 15.589 | 🌖 | Gibbosa calante
+2031-12-31 | 16.367 | 🌖 | Gibbosa calante
+2032-01-01 | 17.222 | 🌖 | Gibbosa calante
+2032-01-02 | 18.078 | 🌖 | Gibbosa calante
+2032-01-03 | 18.933 | 🌖 | Gibbosa calante
+2032-01-04 | 19.789 | 🌖 | Gibbosa calante
+2032-01-05 | 20.645 | 🌖 | Gibbosa calante
