@@ -2,37 +2,6 @@
 
 Dia        | Fase   | Símbolo | Nome
 -----------|-------:|---|---
-2026-03-29 | 10.611 | 🌔 | Lua crescente gibosa
-2026-03-30 | 11.545 | 🌔 | Lua crescente gibosa
-2026-03-31 | 12.556 | 🌔 | Lua crescente gibosa
-2026-04-01 | 13.489 | 🌔 | Lua crescente gibosa
-2026-04-02 | 14.422 | 🌕 | Lua cheia
-2026-04-03 | 15.278 | 🌖 | Lua minguante gibosa
-2026-04-04 | 16.211 | 🌖 | Lua minguante gibosa
-2026-04-05 | 17.067 | 🌖 | Lua minguante gibosa
-2026-04-06 | 17.922 | 🌖 | Lua minguante gibosa
-2026-04-07 | 18.700 | 🌖 | Lua minguante gibosa
-2026-04-08 | 19.556 | 🌖 | Lua minguante gibosa
-2026-04-09 | 20.411 | 🌖 | Lua minguante gibosa
-2026-04-10 | 21.267 | 🌗 | Quarto minguante
-2026-04-11 | 22.122 | 🌘 | Lua minguante
-2026-04-12 | 22.978 | 🌘 | Lua minguante
-2026-04-13 | 23.911 | 🌘 | Lua minguante
-2026-04-14 | 24.922 | 🌘 | Lua minguante
-2026-04-15 | 25.933 | 🌘 | Lua minguante
-2026-04-16 | 26.945 | 🌘 | Lua minguante
-2026-04-17 | 27.956 | 🌘 | Lua minguante
-2026-04-18 |  1.045 | 🌑 | Lua nova
-2026-04-19 |  2.133 | 🌒 | Lua crescente
-2026-04-20 |  3.145 | 🌒 | Lua crescente
-2026-04-21 |  4.233 | 🌒 | Lua crescente
-2026-04-22 |  5.322 | 🌒 | Lua crescente
-2026-04-23 |  6.333 | 🌒 | Lua crescente
-2026-04-24 |  7.345 | 🌓 | Quarto crescente
-2026-04-25 |  8.278 | 🌔 | Lua crescente gibosa
-2026-04-26 |  9.289 | 🌔 | Lua crescente gibosa
-2026-04-27 | 10.222 | 🌔 | Lua crescente gibosa
-2026-04-28 | 11.156 | 🌔 | Lua crescente gibosa
 2026-04-29 | 12.089 | 🌔 | Lua crescente gibosa
 2026-04-30 | 12.945 | 🌔 | Lua crescente gibosa
 2026-05-01 | 13.878 | 🌔 | Lua crescente gibosa
@@ -2111,3 +2080,34 @@ Dia        | Fase   | Símbolo | Nome
 2032-01-03 | 18.933 | 🌖 | Lua minguante gibosa
 2032-01-04 | 19.789 | 🌖 | Lua minguante gibosa
 2032-01-05 | 20.645 | 🌖 | Lua minguante gibosa
+2032-01-06 | 21.500 | 🌗 | Quarto minguante
+2032-01-07 | 22.433 | 🌘 | Lua minguante
+2032-01-08 | 23.367 | 🌘 | Lua minguante
+2032-01-09 | 24.378 | 🌘 | Lua minguante
+2032-01-10 | 25.389 | 🌘 | Lua minguante
+2032-01-11 | 26.478 | 🌘 | Lua minguante
+2032-01-12 | 27.567 | 🌘 | Lua minguante
+2032-01-13 |  0.656 | 🌑 | Lua nova
+2032-01-14 |  1.745 | 🌒 | Lua crescente
+2032-01-15 |  2.833 | 🌒 | Lua crescente
+2032-01-16 |  3.922 | 🌒 | Lua crescente
+2032-01-17 |  4.933 | 🌒 | Lua crescente
+2032-01-18 |  5.945 | 🌒 | Lua crescente
+2032-01-19 |  6.956 | 🌒 | Lua crescente
+2032-01-20 |  7.889 | 🌓 | Quarto crescente
+2032-01-21 |  8.822 | 🌔 | Lua crescente gibosa
+2032-01-22 |  9.756 | 🌔 | Lua crescente gibosa
+2032-01-23 | 10.611 | 🌔 | Lua crescente gibosa
+2032-01-24 | 11.467 | 🌔 | Lua crescente gibosa
+2032-01-25 | 12.322 | 🌔 | Lua crescente gibosa
+2032-01-26 | 13.178 | 🌔 | Lua crescente gibosa
+2032-01-27 | 14.033 | 🌕 | Lua cheia
+2032-01-28 | 14.889 | 🌖 | Lua minguante gibosa
+2032-01-29 | 15.667 | 🌖 | Lua minguante gibosa
+2032-01-30 | 16.522 | 🌖 | Lua minguante gibosa
+2032-01-31 | 17.378 | 🌖 | Lua minguante gibosa
+2032-02-01 | 18.233 | 🌖 | Lua minguante gibosa
+2032-02-02 | 19.089 | 🌖 | Lua minguante gibosa
+2032-02-03 | 20.022 | 🌖 | Lua minguante gibosa
+2032-02-04 | 20.956 | 🌖 | Lua minguante gibosa
+2032-02-05 | 21.889 | 🌗 | Quarto minguante

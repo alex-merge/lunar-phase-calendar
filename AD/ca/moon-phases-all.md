@@ -2,37 +2,6 @@
 
 Dia        | Fase   | Símbol | Nom
 -----------|-------:|---|---
-2026-03-29 | 10.611 | 🌔 | Lluna gibosa creixent
-2026-03-30 | 11.545 | 🌔 | Lluna gibosa creixent
-2026-03-31 | 12.556 | 🌔 | Lluna gibosa creixent
-2026-04-01 | 13.489 | 🌔 | Lluna gibosa creixent
-2026-04-02 | 14.422 | 🌕 | Lluna plena
-2026-04-03 | 15.278 | 🌖 | Lluna gibosa minvant
-2026-04-04 | 16.211 | 🌖 | Lluna gibosa minvant
-2026-04-05 | 17.067 | 🌖 | Lluna gibosa minvant
-2026-04-06 | 17.922 | 🌖 | Lluna gibosa minvant
-2026-04-07 | 18.700 | 🌖 | Lluna gibosa minvant
-2026-04-08 | 19.556 | 🌖 | Lluna gibosa minvant
-2026-04-09 | 20.411 | 🌖 | Lluna gibosa minvant
-2026-04-10 | 21.267 | 🌗 | Cuarto minvant
-2026-04-11 | 22.122 | 🌘 | Lluna minvant
-2026-04-12 | 22.978 | 🌘 | Lluna minvant
-2026-04-13 | 23.911 | 🌘 | Lluna minvant
-2026-04-14 | 24.922 | 🌘 | Lluna minvant
-2026-04-15 | 25.933 | 🌘 | Lluna minvant
-2026-04-16 | 26.945 | 🌘 | Lluna minvant
-2026-04-17 | 27.956 | 🌘 | Lluna minvant
-2026-04-18 |  1.045 | 🌑 | Lluna nova
-2026-04-19 |  2.133 | 🌒 | Lluna nova visible
-2026-04-20 |  3.145 | 🌒 | Lluna nova visible
-2026-04-21 |  4.233 | 🌒 | Lluna nova visible
-2026-04-22 |  5.322 | 🌒 | Lluna nova visible
-2026-04-23 |  6.333 | 🌒 | Lluna nova visible
-2026-04-24 |  7.345 | 🌓 | Cuart creixent
-2026-04-25 |  8.278 | 🌔 | Lluna gibosa creixent
-2026-04-26 |  9.289 | 🌔 | Lluna gibosa creixent
-2026-04-27 | 10.222 | 🌔 | Lluna gibosa creixent
-2026-04-28 | 11.156 | 🌔 | Lluna gibosa creixent
 2026-04-29 | 12.089 | 🌔 | Lluna gibosa creixent
 2026-04-30 | 12.945 | 🌔 | Lluna gibosa creixent
 2026-05-01 | 13.878 | 🌔 | Lluna gibosa creixent
@@ -2111,3 +2080,34 @@ Dia        | Fase   | Símbol | Nom
 2032-01-03 | 18.933 | 🌖 | Lluna gibosa minvant
 2032-01-04 | 19.789 | 🌖 | Lluna gibosa minvant
 2032-01-05 | 20.645 | 🌖 | Lluna gibosa minvant
+2032-01-06 | 21.500 | 🌗 | Cuarto minvant
+2032-01-07 | 22.433 | 🌘 | Lluna minvant
+2032-01-08 | 23.367 | 🌘 | Lluna minvant
+2032-01-09 | 24.378 | 🌘 | Lluna minvant
+2032-01-10 | 25.389 | 🌘 | Lluna minvant
+2032-01-11 | 26.478 | 🌘 | Lluna minvant
+2032-01-12 | 27.567 | 🌘 | Lluna minvant
+2032-01-13 |  0.656 | 🌑 | Lluna nova
+2032-01-14 |  1.745 | 🌒 | Lluna nova visible
+2032-01-15 |  2.833 | 🌒 | Lluna nova visible
+2032-01-16 |  3.922 | 🌒 | Lluna nova visible
+2032-01-17 |  4.933 | 🌒 | Lluna nova visible
+2032-01-18 |  5.945 | 🌒 | Lluna nova visible
+2032-01-19 |  6.956 | 🌒 | Lluna nova visible
+2032-01-20 |  7.889 | 🌓 | Cuart creixent
+2032-01-21 |  8.822 | 🌔 | Lluna gibosa creixent
+2032-01-22 |  9.756 | 🌔 | Lluna gibosa creixent
+2032-01-23 | 10.611 | 🌔 | Lluna gibosa creixent
+2032-01-24 | 11.467 | 🌔 | Lluna gibosa creixent
+2032-01-25 | 12.322 | 🌔 | Lluna gibosa creixent
+2032-01-26 | 13.178 | 🌔 | Lluna gibosa creixent
+2032-01-27 | 14.033 | 🌕 | Lluna plena
+2032-01-28 | 14.889 | 🌖 | Lluna gibosa minvant
+2032-01-29 | 15.667 | 🌖 | Lluna gibosa minvant
+2032-01-30 | 16.522 | 🌖 | Lluna gibosa minvant
+2032-01-31 | 17.378 | 🌖 | Lluna gibosa minvant
+2032-02-01 | 18.233 | 🌖 | Lluna gibosa minvant
+2032-02-02 | 19.089 | 🌖 | Lluna gibosa minvant
+2032-02-03 | 20.022 | 🌖 | Lluna gibosa minvant
+2032-02-04 | 20.956 | 🌖 | Lluna gibosa minvant
+2032-02-05 | 21.889 | 🌗 | Cuarto minvant
