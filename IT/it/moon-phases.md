@@ -2,10 +2,6 @@
 
 Giorno     | Fase   | Simbolo | Nome
 -----------|-------:|---|---
-2026-05-02 | 14.733 | 🌕 | Luna piena
-2026-05-10 | 21.500 | 🌗 | Ultimo quarto
-2026-05-17 |  0.656 | 🌑 | Luna nuova
-2026-05-23 |  7.033 | 🌓 | Primo quarto
 2026-05-31 | 14.111 | 🌕 | Luna piena
 2026-06-08 | 21.033 | 🌗 | Ultimo quarto
 2026-06-15 |  0.345 | 🌑 | Luna nuova
@@ -288,3 +284,7 @@ Giorno     | Fase   | Simbolo | Nome
 2032-01-20 |  7.889 | 🌓 | Primo quarto
 2032-01-27 | 14.033 | 🌕 | Luna piena
 2032-02-05 | 21.889 | 🌗 | Ultimo quarto
+2032-02-11 |  0.189 | 🌑 | Luna nuova
+2032-02-18 |  7.345 | 🌓 | Primo quarto
+2032-02-26 | 14.189 | 🌕 | Luna piena
+2032-03-05 | 21.422 | 🌗 | Ultimo quarto

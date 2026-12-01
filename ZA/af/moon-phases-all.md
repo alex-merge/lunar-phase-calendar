@@ -2,36 +2,6 @@
 
 Dag        | Fase   | Simbool | Naam
 -----------|-------:|---|---
-2026-04-29 | 12.089 | 🌔 | Groeiende bolmaan
-2026-04-30 | 12.945 | 🌔 | Groeiende bolmaan
-2026-05-01 | 13.878 | 🌔 | Groeiende bolmaan
-2026-05-02 | 14.733 | 🌕 | Volmaan
-2026-05-03 | 15.589 | 🌖 | Afnemende bolmaan
-2026-05-04 | 16.445 | 🌖 | Afnemende bolmaan
-2026-05-05 | 17.222 | 🌖 | Afnemende bolmaan
-2026-05-06 | 18.078 | 🌖 | Afnemende bolmaan
-2026-05-07 | 18.933 | 🌖 | Afnemende bolmaan
-2026-05-08 | 19.789 | 🌖 | Afnemende bolmaan
-2026-05-09 | 20.645 | 🌖 | Afnemende bolmaan
-2026-05-10 | 21.500 | 🌗 | Laaste kwartier
-2026-05-11 | 22.433 | 🌘 | Afnemende sekelmaan
-2026-05-12 | 23.445 | 🌘 | Afnemende sekelmaan
-2026-05-13 | 24.378 | 🌘 | Afnemende sekelmaan
-2026-05-14 | 25.467 | 🌘 | Afnemende sekelmaan
-2026-05-15 | 26.478 | 🌘 | Afnemende sekelmaan
-2026-05-16 | 27.567 | 🌘 | Afnemende sekelmaan
-2026-05-17 |  0.656 | 🌑 | Donkermaan
-2026-05-18 |  1.745 | 🌒 | Groeiende sekelmaan
-2026-05-19 |  2.833 | 🌒 | Groeiende sekelmaan
-2026-05-20 |  3.922 | 🌒 | Groeiende sekelmaan
-2026-05-21 |  5.011 | 🌒 | Groeiende sekelmaan
-2026-05-22 |  6.022 | 🌒 | Groeiende sekelmaan
-2026-05-23 |  7.033 | 🌓 | Eerste kwartier
-2026-05-24 |  7.967 | 🌔 | Groeiende bolmaan
-2026-05-25 |  8.900 | 🌔 | Groeiende bolmaan
-2026-05-26 |  9.833 | 🌔 | Groeiende bolmaan
-2026-05-27 | 10.689 | 🌔 | Groeiende bolmaan
-2026-05-28 | 11.622 | 🌔 | Groeiende bolmaan
 2026-05-29 | 12.478 | 🌔 | Groeiende bolmaan
 2026-05-30 | 13.333 | 🌔 | Groeiende bolmaan
 2026-05-31 | 14.111 | 🌕 | Volmaan
@@ -2111,3 +2081,33 @@ Dag        | Fase   | Simbool | Naam
 2032-02-03 | 20.022 | 🌖 | Afnemende bolmaan
 2032-02-04 | 20.956 | 🌖 | Afnemende bolmaan
 2032-02-05 | 21.889 | 🌗 | Laaste kwartier
+2032-02-06 | 22.822 | 🌘 | Afnemende sekelmaan
+2032-02-07 | 23.911 | 🌘 | Afnemende sekelmaan
+2032-02-08 | 24.922 | 🌘 | Afnemende sekelmaan
+2032-02-09 | 26.011 | 🌘 | Afnemende sekelmaan
+2032-02-10 | 27.100 | 🌘 | Afnemende sekelmaan
+2032-02-11 |  0.189 | 🌑 | Donkermaan
+2032-02-12 |  1.278 | 🌒 | Groeiende sekelmaan
+2032-02-13 |  2.367 | 🌒 | Groeiende sekelmaan
+2032-02-14 |  3.378 | 🌒 | Groeiende sekelmaan
+2032-02-15 |  4.467 | 🌒 | Groeiende sekelmaan
+2032-02-16 |  5.478 | 🌒 | Groeiende sekelmaan
+2032-02-17 |  6.411 | 🌒 | Groeiende sekelmaan
+2032-02-18 |  7.345 | 🌓 | Eerste kwartier
+2032-02-19 |  8.278 | 🌔 | Groeiende bolmaan
+2032-02-20 |  9.133 | 🌔 | Groeiende bolmaan
+2032-02-21 |  9.989 | 🌔 | Groeiende bolmaan
+2032-02-22 | 10.845 | 🌔 | Groeiende bolmaan
+2032-02-23 | 11.622 | 🌔 | Groeiende bolmaan
+2032-02-24 | 12.478 | 🌔 | Groeiende bolmaan
+2032-02-25 | 13.333 | 🌔 | Groeiende bolmaan
+2032-02-26 | 14.189 | 🌕 | Volmaan
+2032-02-27 | 15.045 | 🌖 | Afnemende bolmaan
+2032-02-28 | 15.900 | 🌖 | Afnemende bolmaan
+2032-02-29 | 16.756 | 🌖 | Afnemende bolmaan
+2032-03-01 | 17.689 | 🌖 | Afnemende bolmaan
+2032-03-02 | 18.545 | 🌖 | Afnemende bolmaan
+2032-03-03 | 19.478 | 🌖 | Afnemende bolmaan
+2032-03-04 | 20.411 | 🌖 | Afnemende bolmaan
+2032-03-05 | 21.422 | 🌗 | Laaste kwartier
+2032-03-06 | 22.433 | 🌘 | Afnemende sekelmaan

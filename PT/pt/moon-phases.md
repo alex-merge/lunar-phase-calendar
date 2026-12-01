@@ -2,10 +2,6 @@
 
 Dia        | Fase   | Símbolo | Nome
 -----------|-------:|---|---
-2026-05-02 | 14.733 | 🌕 | Lua cheia
-2026-05-10 | 21.500 | 🌗 | Quarto minguante
-2026-05-17 |  0.656 | 🌑 | Lua nova
-2026-05-23 |  7.033 | 🌓 | Quarto crescente
 2026-05-31 | 14.111 | 🌕 | Lua cheia
 2026-06-08 | 21.033 | 🌗 | Quarto minguante
 2026-06-15 |  0.345 | 🌑 | Lua nova
@@ -288,3 +284,7 @@ Dia        | Fase   | Símbolo | Nome
 2032-01-20 |  7.889 | 🌓 | Quarto crescente
 2032-01-27 | 14.033 | 🌕 | Lua cheia
 2032-02-05 | 21.889 | 🌗 | Quarto minguante
+2032-02-11 |  0.189 | 🌑 | Lua nova
+2032-02-18 |  7.345 | 🌓 | Quarto crescente
+2032-02-26 | 14.189 | 🌕 | Lua cheia
+2032-03-05 | 21.422 | 🌗 | Quarto minguante

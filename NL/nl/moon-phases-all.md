@@ -2,36 +2,6 @@
 
 Dag        | Fase   | Symbool | Naam
 -----------|-------:|---|---
-2026-04-29 | 12.089 | 🌔 | Wassende,vooruitspringende maan
-2026-04-30 | 12.945 | 🌔 | Wassende,vooruitspringende maan
-2026-05-01 | 13.878 | 🌔 | Wassende,vooruitspringende maan
-2026-05-02 | 14.733 | 🌕 | Volle maan
-2026-05-03 | 15.589 | 🌖 | Krimpende, vooruitspringende maan
-2026-05-04 | 16.445 | 🌖 | Krimpende, vooruitspringende maan
-2026-05-05 | 17.222 | 🌖 | Krimpende, vooruitspringende maan
-2026-05-06 | 18.078 | 🌖 | Krimpende, vooruitspringende maan
-2026-05-07 | 18.933 | 🌖 | Krimpende, vooruitspringende maan
-2026-05-08 | 19.789 | 🌖 | Krimpende, vooruitspringende maan
-2026-05-09 | 20.645 | 🌖 | Krimpende, vooruitspringende maan
-2026-05-10 | 21.500 | 🌗 | Laatste kwartier
-2026-05-11 | 22.433 | 🌘 | Krimpende, sikkelvormige maan
-2026-05-12 | 23.445 | 🌘 | Krimpende, sikkelvormige maan
-2026-05-13 | 24.378 | 🌘 | Krimpende, sikkelvormige maan
-2026-05-14 | 25.467 | 🌘 | Krimpende, sikkelvormige maan
-2026-05-15 | 26.478 | 🌘 | Krimpende, sikkelvormige maan
-2026-05-16 | 27.567 | 🌘 | Krimpende, sikkelvormige maan
-2026-05-17 |  0.656 | 🌑 | Nieuwe maan
-2026-05-18 |  1.745 | 🌒 | Wassende, sikkelvormige maan
-2026-05-19 |  2.833 | 🌒 | Wassende, sikkelvormige maan
-2026-05-20 |  3.922 | 🌒 | Wassende, sikkelvormige maan
-2026-05-21 |  5.011 | 🌒 | Wassende, sikkelvormige maan
-2026-05-22 |  6.022 | 🌒 | Wassende, sikkelvormige maan
-2026-05-23 |  7.033 | 🌓 | Eerste kwartier
-2026-05-24 |  7.967 | 🌔 | Wassende,vooruitspringende maan
-2026-05-25 |  8.900 | 🌔 | Wassende,vooruitspringende maan
-2026-05-26 |  9.833 | 🌔 | Wassende,vooruitspringende maan
-2026-05-27 | 10.689 | 🌔 | Wassende,vooruitspringende maan
-2026-05-28 | 11.622 | 🌔 | Wassende,vooruitspringende maan
 2026-05-29 | 12.478 | 🌔 | Wassende,vooruitspringende maan
 2026-05-30 | 13.333 | 🌔 | Wassende,vooruitspringende maan
 2026-05-31 | 14.111 | 🌕 | Volle maan
@@ -2111,3 +2081,33 @@ Dag        | Fase   | Symbool | Naam
 2032-02-03 | 20.022 | 🌖 | Krimpende, vooruitspringende maan
 2032-02-04 | 20.956 | 🌖 | Krimpende, vooruitspringende maan
 2032-02-05 | 21.889 | 🌗 | Laatste kwartier
+2032-02-06 | 22.822 | 🌘 | Krimpende, sikkelvormige maan
+2032-02-07 | 23.911 | 🌘 | Krimpende, sikkelvormige maan
+2032-02-08 | 24.922 | 🌘 | Krimpende, sikkelvormige maan
+2032-02-09 | 26.011 | 🌘 | Krimpende, sikkelvormige maan
+2032-02-10 | 27.100 | 🌘 | Krimpende, sikkelvormige maan
+2032-02-11 |  0.189 | 🌑 | Nieuwe maan
+2032-02-12 |  1.278 | 🌒 | Wassende, sikkelvormige maan
+2032-02-13 |  2.367 | 🌒 | Wassende, sikkelvormige maan
+2032-02-14 |  3.378 | 🌒 | Wassende, sikkelvormige maan
+2032-02-15 |  4.467 | 🌒 | Wassende, sikkelvormige maan
+2032-02-16 |  5.478 | 🌒 | Wassende, sikkelvormige maan
+2032-02-17 |  6.411 | 🌒 | Wassende, sikkelvormige maan
+2032-02-18 |  7.345 | 🌓 | Eerste kwartier
+2032-02-19 |  8.278 | 🌔 | Wassende,vooruitspringende maan
+2032-02-20 |  9.133 | 🌔 | Wassende,vooruitspringende maan
+2032-02-21 |  9.989 | 🌔 | Wassende,vooruitspringende maan
+2032-02-22 | 10.845 | 🌔 | Wassende,vooruitspringende maan
+2032-02-23 | 11.622 | 🌔 | Wassende,vooruitspringende maan
+2032-02-24 | 12.478 | 🌔 | Wassende,vooruitspringende maan
+2032-02-25 | 13.333 | 🌔 | Wassende,vooruitspringende maan
+2032-02-26 | 14.189 | 🌕 | Volle maan
+2032-02-27 | 15.045 | 🌖 | Krimpende, vooruitspringende maan
+2032-02-28 | 15.900 | 🌖 | Krimpende, vooruitspringende maan
+2032-02-29 | 16.756 | 🌖 | Krimpende, vooruitspringende maan
+2032-03-01 | 17.689 | 🌖 | Krimpende, vooruitspringende maan
+2032-03-02 | 18.545 | 🌖 | Krimpende, vooruitspringende maan
+2032-03-03 | 19.478 | 🌖 | Krimpende, vooruitspringende maan
+2032-03-04 | 20.411 | 🌖 | Krimpende, vooruitspringende maan
+2032-03-05 | 21.422 | 🌗 | Laatste kwartier
+2032-03-06 | 22.433 | 🌘 | Krimpende, sikkelvormige maan

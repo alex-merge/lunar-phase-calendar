@@ -2,10 +2,6 @@
 
 Jour       | Phase  | Symbole | Nom
 -----------|-------:|---|---
-2026-05-02 | 14.733 | 🌕 | Pleine lune
-2026-05-10 | 21.500 | 🌗 | Dernier quartier
-2026-05-17 |  0.656 | 🌑 | Nouvelle lune
-2026-05-23 |  7.033 | 🌓 | Premier quartier
 2026-05-31 | 14.111 | 🌕 | Pleine lune
 2026-06-08 | 21.033 | 🌗 | Dernier quartier
 2026-06-15 |  0.345 | 🌑 | Nouvelle lune
@@ -288,3 +284,7 @@ Jour       | Phase  | Symbole | Nom
 2032-01-20 |  7.889 | 🌓 | Premier quartier
 2032-01-27 | 14.033 | 🌕 | Pleine lune
 2032-02-05 | 21.889 | 🌗 | Dernier quartier
+2032-02-11 |  0.189 | 🌑 | Nouvelle lune
+2032-02-18 |  7.345 | 🌓 | Premier quartier
+2032-02-26 | 14.189 | 🌕 | Pleine lune
+2032-03-05 | 21.422 | 🌗 | Dernier quartier

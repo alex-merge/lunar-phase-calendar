@@ -2,36 +2,6 @@
 
 Día        | Fase   | Símbolo | Nombre
 -----------|-------:|---|---
-2026-04-29 | 12.089 | 🌔 | Luna creciente gibosa
-2026-04-30 | 12.945 | 🌔 | Luna creciente gibosa
-2026-05-01 | 13.878 | 🌔 | Luna creciente gibosa
-2026-05-02 | 14.733 | 🌕 | Luna llena
-2026-05-03 | 15.589 | 🌖 | Luna menguante gibosa
-2026-05-04 | 16.445 | 🌖 | Luna menguante gibosa
-2026-05-05 | 17.222 | 🌖 | Luna menguante gibosa
-2026-05-06 | 18.078 | 🌖 | Luna menguante gibosa
-2026-05-07 | 18.933 | 🌖 | Luna menguante gibosa
-2026-05-08 | 19.789 | 🌖 | Luna menguante gibosa
-2026-05-09 | 20.645 | 🌖 | Luna menguante gibosa
-2026-05-10 | 21.500 | 🌗 | Cuarto menguante
-2026-05-11 | 22.433 | 🌘 | Luna menguante
-2026-05-12 | 23.445 | 🌘 | Luna menguante
-2026-05-13 | 24.378 | 🌘 | Luna menguante
-2026-05-14 | 25.467 | 🌘 | Luna menguante
-2026-05-15 | 26.478 | 🌘 | Luna menguante
-2026-05-16 | 27.567 | 🌘 | Luna menguante
-2026-05-17 |  0.656 | 🌑 | Luna nueva
-2026-05-18 |  1.745 | 🌒 | Luna creciente
-2026-05-19 |  2.833 | 🌒 | Luna creciente
-2026-05-20 |  3.922 | 🌒 | Luna creciente
-2026-05-21 |  5.011 | 🌒 | Luna creciente
-2026-05-22 |  6.022 | 🌒 | Luna creciente
-2026-05-23 |  7.033 | 🌓 | Cuarto creciente
-2026-05-24 |  7.967 | 🌔 | Luna creciente gibosa
-2026-05-25 |  8.900 | 🌔 | Luna creciente gibosa
-2026-05-26 |  9.833 | 🌔 | Luna creciente gibosa
-2026-05-27 | 10.689 | 🌔 | Luna creciente gibosa
-2026-05-28 | 11.622 | 🌔 | Luna creciente gibosa
 2026-05-29 | 12.478 | 🌔 | Luna creciente gibosa
 2026-05-30 | 13.333 | 🌔 | Luna creciente gibosa
 2026-05-31 | 14.111 | 🌕 | Luna llena
@@ -2111,3 +2081,33 @@ Día        | Fase   | Símbolo | Nombre
 2032-02-03 | 20.022 | 🌖 | Luna menguante gibosa
 2032-02-04 | 20.956 | 🌖 | Luna menguante gibosa
 2032-02-05 | 21.889 | 🌗 | Cuarto menguante
+2032-02-06 | 22.822 | 🌘 | Luna menguante
+2032-02-07 | 23.911 | 🌘 | Luna menguante
+2032-02-08 | 24.922 | 🌘 | Luna menguante
+2032-02-09 | 26.011 | 🌘 | Luna menguante
+2032-02-10 | 27.100 | 🌘 | Luna menguante
+2032-02-11 |  0.189 | 🌑 | Luna nueva
+2032-02-12 |  1.278 | 🌒 | Luna creciente
+2032-02-13 |  2.367 | 🌒 | Luna creciente
+2032-02-14 |  3.378 | 🌒 | Luna creciente
+2032-02-15 |  4.467 | 🌒 | Luna creciente
+2032-02-16 |  5.478 | 🌒 | Luna creciente
+2032-02-17 |  6.411 | 🌒 | Luna creciente
+2032-02-18 |  7.345 | 🌓 | Cuarto creciente
+2032-02-19 |  8.278 | 🌔 | Luna creciente gibosa
+2032-02-20 |  9.133 | 🌔 | Luna creciente gibosa
+2032-02-21 |  9.989 | 🌔 | Luna creciente gibosa
+2032-02-22 | 10.845 | 🌔 | Luna creciente gibosa
+2032-02-23 | 11.622 | 🌔 | Luna creciente gibosa
+2032-02-24 | 12.478 | 🌔 | Luna creciente gibosa
+2032-02-25 | 13.333 | 🌔 | Luna creciente gibosa
+2032-02-26 | 14.189 | 🌕 | Luna llena
+2032-02-27 | 15.045 | 🌖 | Luna menguante gibosa
+2032-02-28 | 15.900 | 🌖 | Luna menguante gibosa
+2032-02-29 | 16.756 | 🌖 | Luna menguante gibosa
+2032-03-01 | 17.689 | 🌖 | Luna menguante gibosa
+2032-03-02 | 18.545 | 🌖 | Luna menguante gibosa
+2032-03-03 | 19.478 | 🌖 | Luna menguante gibosa
+2032-03-04 | 20.411 | 🌖 | Luna menguante gibosa
+2032-03-05 | 21.422 | 🌗 | Cuarto menguante
+2032-03-06 | 22.433 | 🌘 | Luna menguante

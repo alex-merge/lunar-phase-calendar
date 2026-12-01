@@ -2,36 +2,6 @@
 
 Tag        | Phase  | Symbole | Name
 -----------|-------:|---|---
-2026-04-29 | 12.089 | 🌔 | Zunehmender Mond
-2026-04-30 | 12.945 | 🌔 | Zunehmender Mond
-2026-05-01 | 13.878 | 🌔 | Zunehmender Mond
-2026-05-02 | 14.733 | 🌕 | Vollmond
-2026-05-03 | 15.589 | 🌖 | Abnehmender Mond
-2026-05-04 | 16.445 | 🌖 | Abnehmender Mond
-2026-05-05 | 17.222 | 🌖 | Abnehmender Mond
-2026-05-06 | 18.078 | 🌖 | Abnehmender Mond
-2026-05-07 | 18.933 | 🌖 | Abnehmender Mond
-2026-05-08 | 19.789 | 🌖 | Abnehmender Mond
-2026-05-09 | 20.645 | 🌖 | Abnehmender Mond
-2026-05-10 | 21.500 | 🌗 | Letztes Viertel
-2026-05-11 | 22.433 | 🌘 | Abnehmender Sichelmond
-2026-05-12 | 23.445 | 🌘 | Abnehmender Sichelmond
-2026-05-13 | 24.378 | 🌘 | Abnehmender Sichelmond
-2026-05-14 | 25.467 | 🌘 | Abnehmender Sichelmond
-2026-05-15 | 26.478 | 🌘 | Abnehmender Sichelmond
-2026-05-16 | 27.567 | 🌘 | Abnehmender Sichelmond
-2026-05-17 |  0.656 | 🌑 | Neumond
-2026-05-18 |  1.745 | 🌒 | Zunehmender Sichelmond
-2026-05-19 |  2.833 | 🌒 | Zunehmender Sichelmond
-2026-05-20 |  3.922 | 🌒 | Zunehmender Sichelmond
-2026-05-21 |  5.011 | 🌒 | Zunehmender Sichelmond
-2026-05-22 |  6.022 | 🌒 | Zunehmender Sichelmond
-2026-05-23 |  7.033 | 🌓 | Erstes Viertel
-2026-05-24 |  7.967 | 🌔 | Zunehmender Mond
-2026-05-25 |  8.900 | 🌔 | Zunehmender Mond
-2026-05-26 |  9.833 | 🌔 | Zunehmender Mond
-2026-05-27 | 10.689 | 🌔 | Zunehmender Mond
-2026-05-28 | 11.622 | 🌔 | Zunehmender Mond
 2026-05-29 | 12.478 | 🌔 | Zunehmender Mond
 2026-05-30 | 13.333 | 🌔 | Zunehmender Mond
 2026-05-31 | 14.111 | 🌕 | Vollmond
@@ -2111,3 +2081,33 @@ Tag        | Phase  | Symbole | Name
 2032-02-03 | 20.022 | 🌖 | Abnehmender Mond
 2032-02-04 | 20.956 | 🌖 | Abnehmender Mond
 2032-02-05 | 21.889 | 🌗 | Letztes Viertel
+2032-02-06 | 22.822 | 🌘 | Abnehmender Sichelmond
+2032-02-07 | 23.911 | 🌘 | Abnehmender Sichelmond
+2032-02-08 | 24.922 | 🌘 | Abnehmender Sichelmond
+2032-02-09 | 26.011 | 🌘 | Abnehmender Sichelmond
+2032-02-10 | 27.100 | 🌘 | Abnehmender Sichelmond
+2032-02-11 |  0.189 | 🌑 | Neumond
+2032-02-12 |  1.278 | 🌒 | Zunehmender Sichelmond
+2032-02-13 |  2.367 | 🌒 | Zunehmender Sichelmond
+2032-02-14 |  3.378 | 🌒 | Zunehmender Sichelmond
+2032-02-15 |  4.467 | 🌒 | Zunehmender Sichelmond
+2032-02-16 |  5.478 | 🌒 | Zunehmender Sichelmond
+2032-02-17 |  6.411 | 🌒 | Zunehmender Sichelmond
+2032-02-18 |  7.345 | 🌓 | Erstes Viertel
+2032-02-19 |  8.278 | 🌔 | Zunehmender Mond
+2032-02-20 |  9.133 | 🌔 | Zunehmender Mond
+2032-02-21 |  9.989 | 🌔 | Zunehmender Mond
+2032-02-22 | 10.845 | 🌔 | Zunehmender Mond
+2032-02-23 | 11.622 | 🌔 | Zunehmender Mond
+2032-02-24 | 12.478 | 🌔 | Zunehmender Mond
+2032-02-25 | 13.333 | 🌔 | Zunehmender Mond
+2032-02-26 | 14.189 | 🌕 | Vollmond
+2032-02-27 | 15.045 | 🌖 | Abnehmender Mond
+2032-02-28 | 15.900 | 🌖 | Abnehmender Mond
+2032-02-29 | 16.756 | 🌖 | Abnehmender Mond
+2032-03-01 | 17.689 | 🌖 | Abnehmender Mond
+2032-03-02 | 18.545 | 🌖 | Abnehmender Mond
+2032-03-03 | 19.478 | 🌖 | Abnehmender Mond
+2032-03-04 | 20.411 | 🌖 | Abnehmender Mond
+2032-03-05 | 21.422 | 🌗 | Letztes Viertel
+2032-03-06 | 22.433 | 🌘 | Abnehmender Sichelmond

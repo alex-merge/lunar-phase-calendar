@@ -2,10 +2,6 @@
 
 Day        | Phase  | Symbol | Name
 -----------|-------:|---|---
-2026-05-02 | 14.733 | 🌕 | Full moon
-2026-05-10 | 21.500 | 🌗 | Last quarter
-2026-05-17 |  0.656 | 🌑 | New moon
-2026-05-23 |  7.033 | 🌓 | First quarter
 2026-05-31 | 14.111 | 🌕 | Full moon
 2026-06-08 | 21.033 | 🌗 | Last quarter
 2026-06-15 |  0.345 | 🌑 | New moon
@@ -288,3 +284,7 @@ Day        | Phase  | Symbol | Name
 2032-01-20 |  7.889 | 🌓 | First quarter
 2032-01-27 | 14.033 | 🌕 | Full moon
 2032-02-05 | 21.889 | 🌗 | Last quarter
+2032-02-11 |  0.189 | 🌑 | New moon
+2032-02-18 |  7.345 | 🌓 | First quarter
+2032-02-26 | 14.189 | 🌕 | Full moon
+2032-03-05 | 21.422 | 🌗 | Last quarter

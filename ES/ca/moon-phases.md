@@ -2,10 +2,6 @@
 
 Dia        | Fase   | Símbol | Nom
 -----------|-------:|---|---
-2026-05-02 | 14.733 | 🌕 | Lluna plena
-2026-05-10 | 21.500 | 🌗 | Cuarto minvant
-2026-05-17 |  0.656 | 🌑 | Lluna nova
-2026-05-23 |  7.033 | 🌓 | Cuart creixent
 2026-05-31 | 14.111 | 🌕 | Lluna plena
 2026-06-08 | 21.033 | 🌗 | Cuarto minvant
 2026-06-15 |  0.345 | 🌑 | Lluna nova
@@ -288,3 +284,7 @@ Dia        | Fase   | Símbol | Nom
 2032-01-20 |  7.889 | 🌓 | Cuart creixent
 2032-01-27 | 14.033 | 🌕 | Lluna plena
 2032-02-05 | 21.889 | 🌗 | Cuarto minvant
+2032-02-11 |  0.189 | 🌑 | Lluna nova
+2032-02-18 |  7.345 | 🌓 | Cuart creixent
+2032-02-26 | 14.189 | 🌕 | Lluna plena
+2032-03-05 | 21.422 | 🌗 | Cuarto minvant
